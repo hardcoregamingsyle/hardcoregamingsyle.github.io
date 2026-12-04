@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hardcoregamingsyle.github.io/sitemap.xml
